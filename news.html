@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>NEWS</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<nav class="top-nav">
+    <a href="index.html">AJAX Search</a>
+    <a href="news.html" class="active">News</a>
+</nav>
+
+<div class="news-page">
+    <h1 class="news-title">NEWS</h1>
+
+    <input type="text" id="search" class="news-search" placeholder="Поиск по новостям">
+
+    <div id="newsList"></div>
+    <div id="pagination" class="news-pagination"></div>
+</div>
+
+<div id="modalOverlay" class="modal-overlay">
+    <div class="modal">
+        <span class="modal-close" id="modalClose">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <p id="modalBody"></p>
+    </div>
+</div>
+
+<script src="js/news.js"></script>
+</body>
+</html>
